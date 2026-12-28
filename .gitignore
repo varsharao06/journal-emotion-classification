@@ -1,0 +1,17 @@
+data/
+runs/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+.env*
+*.xlsx
+*.csv
+*.pkl
+*.joblib
+*.parquet
+*.log
+*.zip
+gradio_cached_examples/
+.gradio/
+flagged/
